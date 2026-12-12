@@ -1,7 +1,7 @@
 # Ultima execucao
 
-- Baixados agora: **1**
-- Ja subidos como anuncio (pulados): 409
+- Baixados agora: **2**
+- Ja subidos como anuncio (pulados): 413
 - Ja estavam baixados (pulados): 3
 - Falhas: **0**
 
@@ -15,3 +15,4 @@
 | 203 | https://www.instagram.com/p/Ddt6evdpBj8/ |
 | 204 | https://www.instagram.com/p/Dd2VB3Lx8Rs/ |
 | 365 | https://não postou, me mandou no privado. |
+| 423 | https://---- vídeo caiu do tiktok |
