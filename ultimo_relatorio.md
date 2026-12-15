@@ -1,8 +1,8 @@
 # Ultima execucao
 
-- Baixados agora: **2**
+- Baixados agora: **0**
 - Ja subidos como anuncio (pulados): 413
-- Ja estavam baixados (pulados): 3
+- Ja estavam baixados (pulados): 5
 - Falhas: **0**
 
 
